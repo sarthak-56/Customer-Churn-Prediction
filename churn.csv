@@ -1,0 +1,101 @@
+gender,age,tenure,monthly_charges,contract,payment_method,churn,total_charges
+Male,35,7,105.18,Month-to-month,UPI,No,736.26
+Female,43,59,58.87,Month-to-month,Credit Card,Yes,3473.33
+Male,61,51,46.79,Month-to-month,Net Banking,No,2386.29
+Male,51,22,33.67,Two year,UPI,No,740.74
+Male,27,28,83.18,Yearly,Debit Card,No,2329.04
+Female,53,2,90.98,Two year,UPI,No,181.96
+Male,31,42,31.49,Month-to-month,Credit Card,No,1322.58
+Male,48,45,76.09,Yearly,Credit Card,No,3424.05
+Male,65,57,50.38,Two year,Credit Card,No,2871.66
+Female,32,53,88.07,Yearly,Net Banking,Yes,4667.71
+Male,25,6,45.69,Two year,UPI,Yes,274.14
+Male,31,28,92.18,Yearly,Net Banking,No,2581.04
+Male,40,28,64.81,Month-to-month,Net Banking,No,1814.68
+Male,57,44,114.31,Month-to-month,Credit Card,No,5029.64
+Female,38,44,42.38,Yearly,Credit Card,Yes,1864.72
+Male,33,20,60.7,Two year,Net Banking,No,1214.0
+Female,62,30,40.21,Month-to-month,UPI,No,1206.3
+Female,35,11,113.22,Month-to-month,Debit Card,Yes,1245.42
+Female,64,58,108.96,Month-to-month,Net Banking,No,6319.68
+Male,41,55,53.21,Yearly,UPI,No,2926.55
+Female,43,28,89.4,Yearly,Credit Card,No,2503.2
+Male,42,25,103.55,Two year,Credit Card,No,2588.75
+Female,62,39,79.97,Two year,UPI,Yes,3118.83
+Female,58,33,77.67,Two year,Debit Card,Yes,2563.11
+Female,46,1,51.77,Yearly,Credit Card,Yes,51.77
+Female,32,57,38.38,Yearly,Credit Card,No,2187.66
+Female,62,27,110.75,Two year,Credit Card,No,2990.25
+Female,18,57,111.04,Two year,UPI,No,6329.28
+Female,42,52,86.98,Yearly,Net Banking,No,4522.96
+Female,24,13,60.51,Two year,Credit Card,No,786.63
+Male,26,41,61.43,Month-to-month,Net Banking,No,2518.63
+Male,41,3,95.34,Yearly,Debit Card,No,286.02
+Female,18,39,110.74,Two year,Credit Card,Yes,4318.86
+Female,61,6,109.84,Yearly,Credit Card,Yes,659.04
+Female,25,8,100.19,Month-to-month,Debit Card,No,801.52
+Male,41,27,87.78,Yearly,Credit Card,No,2370.06
+Female,28,9,37.57,Yearly,Net Banking,Yes,338.13
+Male,68,37,44.55,Yearly,UPI,No,1648.35
+Male,34,33,110.87,Yearly,Net Banking,No,3658.71
+Male,25,51,84.58,Month-to-month,UPI,Yes,4313.58
+Male,52,42,30.83,Yearly,UPI,No,1294.86
+Male,52,44,39.13,Yearly,Net Banking,No,1721.72
+Female,50,24,89.72,Two year,Net Banking,No,2153.28
+Female,22,15,30.46,Yearly,Net Banking,Yes,456.9
+Female,59,59,44.47,Two year,Net Banking,No,2623.73
+Female,56,54,79.39,Month-to-month,Debit Card,No,4287.06
+Female,58,32,92.27,Month-to-month,Credit Card,No,2952.64
+Male,45,32,88.68,Month-to-month,UPI,No,2837.76
+Female,24,24,50.18,Month-to-month,Net Banking,No,1204.32
+Female,26,41,94.1,Two year,Net Banking,No,3858.1
+Male,25,52,51.35,Yearly,Net Banking,No,2670.2
+Female,29,49,59.29,Month-to-month,Debit Card,No,2905.21
+Male,51,49,97.18,Yearly,Net Banking,No,4761.82
+Female,50,58,88.47,Two year,Net Banking,Yes,5131.26
+Male,65,52,106.43,Two year,Net Banking,No,5534.36
+Female,40,12,89.19,Two year,Credit Card,No,1070.28
+Female,41,39,81.15,Month-to-month,Debit Card,Yes,3164.85
+Male,54,2,38.43,Yearly,Net Banking,No,76.86
+Male,52,3,63.09,Yearly,UPI,Yes,189.27
+Male,61,49,53.87,Yearly,UPI,No,2639.63
+Male,57,37,51.96,Two year,UPI,No,1922.52
+Male,39,49,117.57,Month-to-month,Debit Card,No,5760.93
+Male,44,56,65.38,Two year,Debit Card,Yes,3661.28
+Male,52,17,110.28,Two year,UPI,No,1874.76
+Male,18,59,86.8,Yearly,Net Banking,No,5121.2
+Female,52,49,101.53,Two year,Debit Card,No,4974.97
+Female,54,2,75.24,Yearly,UPI,No,150.48
+Male,64,2,81.92,Month-to-month,UPI,No,163.84
+Female,31,28,74.33,Yearly,Net Banking,No,2081.24
+Female,20,54,47.57,Month-to-month,Credit Card,No,2568.78
+Female,18,23,95.02,Yearly,Debit Card,Yes,2185.46
+Female,22,37,55.27,Two year,Net Banking,No,2044.99
+Male,43,32,32.19,Two year,UPI,No,1030.08
+Female,31,33,88.09,Month-to-month,UPI,Yes,2906.97
+Male,56,1,45.94,Month-to-month,Net Banking,No,45.94
+Female,44,19,114.64,Month-to-month,Debit Card,No,2178.16
+Female,26,2,115.85,Yearly,Credit Card,No,231.7
+Female,32,53,112.34,Yearly,Credit Card,No,5954.02
+Male,32,44,63.31,Month-to-month,UPI,No,2785.64
+Female,43,26,31.39,Two year,Debit Card,No,816.14
+Male,59,32,113.55,Yearly,Credit Card,No,3633.6
+Female,30,6,68.54,Yearly,Debit Card,Yes,411.24
+Male,68,32,117.0,Yearly,Debit Card,No,3744.0
+Female,49,55,116.73,Month-to-month,UPI,No,6420.15
+Male,56,4,106.77,Month-to-month,Credit Card,Yes,427.08
+Male,66,55,56.5,Month-to-month,Net Banking,No,3107.5
+Female,69,11,64.66,Month-to-month,UPI,No,711.26
+Male,49,56,106.6,Month-to-month,Credit Card,No,5969.6
+Female,21,59,58.52,Two year,Credit Card,No,3452.68
+Female,47,17,45.25,Two year,Credit Card,No,769.25
+Female,54,38,80.11,Month-to-month,Credit Card,No,3044.18
+Female,40,24,114.25,Yearly,Credit Card,Yes,2742.0
+Female,56,5,92.64,Month-to-month,Debit Card,No,463.2
+Female,62,52,81.31,Two year,UPI,No,4228.12
+Female,32,34,38.75,Two year,Debit Card,Yes,1317.5
+Female,60,6,85.35,Yearly,Net Banking,No,512.1
+Female,46,22,119.1,Two year,Credit Card,Yes,2620.2
+Female,53,11,42.61,Month-to-month,UPI,Yes,468.71
+Female,30,48,76.65,Yearly,Credit Card,Yes,3679.2
+Male,49,16,108.96,Month-to-month,UPI,Yes,1743.36
